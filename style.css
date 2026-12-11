@@ -234,7 +234,7 @@ main section{
     width: 100%;
 }
 
-.menu-list article {
+.box-element {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -242,6 +242,14 @@ main section{
     padding: 2rem;
     border: var(--border);
     text-align: center;
+    transition: background 0.5s linear;
+}
+.menu-list article:hover{
+    background: #fff;
+}
+.menu-list article:hover>*{
+    color:var(--black);
+   
 }
 
 .menu-list article img {
@@ -271,4 +279,411 @@ main section{
     background: var(--cor-principal);
     color: white;
     font-size: 1.4rem;
+}
+.avaliacoes{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+.avaliacoes-clients{
+    display: grid;
+    grid-template-columns: repeat(3,minmax(10rem,1fr));
+    gap:5px;
+    padding: 2rem;
+    line-height: 1.5;
+    ;
+}
+.avaliacoes-clients figure img {
+    border-radius:7rem;
+}
+.avaliacoes-clients img:first-of-type {
+    padding: 2rem 0;
+
+}
+.box-element p{
+    margin-inline:auto;
+    font-weight: 300;
+    color:white !important;
+
+
+}
+.avaliacoes-clients figure img {
+    max-width: 65%;
+    height: auto;
+    object-fit: cover;
+
+}
+.endereco {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    margin: 0 auto;
+    gap:1rem;
+}
+
+.endereco iframe {
+    width: 70%;
+    margin: 0 auto;
+    min-height: 40rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 1rem;
+    display: block;
+}
+.footer {
+    
+    border-top: var(--border);
+    padding: 4rem 8% 2rem;
+    margin-top: 5rem;
+    width: 80%;
+    height: fit-content;
+    margin: 0 auto;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 3rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer h3 {
+    color: var(--cor-principal);
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+}
+
+.footer p,
+.footer a {
+    color: #ccc;
+    font-size: 1.4rem;
+    line-height: 1.8;
+}
+
+.footer-logo img {
+    max-width: 14rem;
+    margin-bottom: 1.5rem;
+}
+
+.footer-logo p {
+    max-width: 25rem;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.footer-links a:hover {
+    color: var(--hover);
+    padding-left: 0.5rem;
+}
+
+.footer-contact p {
+    margin-bottom: 1rem;
+}
+
+.footer-contact i {
+    color: var(--cor-principal);
+    margin-right: 0.8rem;
+}
+
+.footer .social-icons {
+    display: flex;
+    gap: 1.2rem;
+    flex-wrap: wrap;
+}
+
+.footer .social-icons a {
+    width: 4.5rem;
+    height: 4.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-size: 2rem;
+    color: white;
+    transition: 0.3s ease;
+}
+
+.footer .whatsapp {
+    background: #25D366;
+}
+
+.footer .youtube {
+    background: #FF0000;
+}
+
+.footer .tiktok {
+    background: #111;
+    border: 1px solid #333;
+}
+
+.footer .social-icons a:hover {
+    transform: translateY(-0.5rem);
+}
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: 4rem auto 0;
+    padding-top: 2rem;
+    border-top: var(--border);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    text-align: center;
+}
+
+.footer-bottom span {
+    color: var(--cor-principal);
+}
+
+.footer-bottom .fa-heart {
+    color: #e74c3c;
+}
+/* Tablets */
+@media (max-width: 992px) {
+
+    .header {
+        padding: 1.5rem 3%;
+    }
+
+    .header .navbar {
+        gap: 1.5rem;
+    }
+
+    .header .navbar ul {
+        gap: 1.2rem;
+        font-size: 1.3rem;
+    }
+
+    main section {
+        width: 90%;
+    }
+
+    #Home {
+        background-position: center;
+        height: 80vh;
+    }
+
+    .sobre-content {
+        gap: 2rem;
+    }
+
+    .menu-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .avaliacoes-clients {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.5rem;
+    }
+
+    .endereco {
+        width: 90%;
+    }
+
+    .endereco iframe {
+        width: 90%;
+    }
+
+    .footer {
+        width: 95%;
+        padding: 4rem 3%;
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+/* Telemóveis */
+@media (max-width: 768px) {
+
+    .header {
+        padding: 1.5rem 2%;
+    }
+
+    .header .navbar {
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .header .navbar img {
+        max-height: 4rem;
+    }
+
+    .header .navbar ul {
+        order: 3;
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1.5rem;
+        font-size: 1.3rem;
+    }
+
+    .header .navbar .icons {
+        font-size: 1.6rem;
+        gap: 1rem;
+    }
+
+    main section {
+        width: 95%;
+        padding: 2rem 1rem;
+    }
+
+    #Home {
+        min-height: 75vh;
+        height: auto;
+        justify-content: center;
+        background-position: center;
+        padding: 10rem 2rem 4rem;
+    }
+
+    #Home .home-content {
+        max-width: 100%;
+    }
+
+    #Home .home-content h3 {
+        font-size: clamp(2.5rem, 6vw, 3.5rem);
+        padding-top: 2rem;
+    }
+
+    #Home .home-content p {
+        font-size: 1.4rem;
+    }
+
+    .sobre-content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .sobre-content figure,
+    .sobre-content article {
+        width: 100%;
+    }
+
+    .sobre-content article {
+        padding: 1rem 0;
+    }
+
+    .title {
+        padding: 2.5rem 0;
+    }
+
+    .menu-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .avaliacoes-clients {
+        grid-template-columns: 1fr;
+        padding: 1rem;
+    }
+
+    .endereco {
+        width: 100%;
+    }
+
+    .endereco iframe {
+        width: 100%;
+        min-height: 30rem;
+    }
+
+    .footer {
+        width: 100%;
+        padding: 4rem 2rem 2rem;
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2.5rem;
+    }
+
+    .footer-bottom {
+        justify-content: center;
+    }
+}
+
+
+/* Telemóveis pequenos */
+@media (max-width: 480px) {
+
+    :root {
+        font-size: 9px;
+    }
+
+    .header .navbar ul {
+        gap: 1rem;
+        font-size: 1.2rem;
+    }
+
+    .header .navbar .icons {
+        font-size: 1.8rem;
+    }
+
+    #Home {
+        min-height: 70vh;
+        padding: 11rem 1.5rem 3rem;
+    }
+
+    #Home .home-content h3 {
+        font-size: 2.8rem;
+    }
+
+    #Home .home-content p {
+        font-size: 1.4rem;
+        line-height: 1.7;
+    }
+
+    .sobre-content h3 {
+        font-size: 2.3rem;
+    }
+
+    .sobre-content p {
+        font-size: 1.4rem;
+    }
+
+    .menu-list {
+        grid-template-columns: 1fr;
+    }
+
+    .box-element {
+        padding: 2rem 1.5rem;
+    }
+
+    .avaliacoes-clients {
+        padding: 0;
+    }
+
+    .endereco iframe {
+        min-height: 25rem;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .footer-logo p {
+        margin: 0 auto;
+    }
+
+    .footer-links {
+        align-items: center;
+    }
+
+    .footer .social-icons {
+        justify-content: center;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: center;
+    }
 }
